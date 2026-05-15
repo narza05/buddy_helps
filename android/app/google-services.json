@@ -1,0 +1,114 @@
+{
+  "project_info": {
+    "project_number": "459988856665",
+    "project_id": "test-fb69b",
+    "storage_bucket": "test-fb69b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459988856665:android:18c68a0d787486b883a648",
+        "android_client_info": {
+          "package_name": "com.ankush.buddy_helps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "459988856665-1ib2m0gumr8gmt7j6kd5pk7flv977k2t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ankush.buddy_helps",
+            "certificate_hash": "838ad2ca8480652c1e805e218bb8516ec59e487c"
+          }
+        },
+        {
+          "client_id": "459988856665-u23btinknjud9fk7tdg9u40gr2jobskk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ankush.buddy_helps",
+            "certificate_hash": "30951e4ec8313029a56f98523a140413a262f548"
+          }
+        },
+        {
+          "client_id": "459988856665-0vj2d1ins70mp34lsv2ljll64e9lflau.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA6rDHwAzH4Xb7t3SK5oXEWSd6Mra6lYc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "459988856665-0vj2d1ins70mp34lsv2ljll64e9lflau.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "459988856665-b8g9jam81u15khqdtqqd3ed3gn2ajusq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cabDriverApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459988856665:android:06b29fefaaf1674a83a648",
+        "android_client_info": {
+          "package_name": "com.example.cab_driver_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "459988856665-9alajm6i59vvao8drbpp1468buekjr6d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cab_driver_app",
+            "certificate_hash": "30951e4ec8313029a56f98523a140413a262f548"
+          }
+        },
+        {
+          "client_id": "459988856665-iroa3dpdagemeba9r5dlueg90ufcf27p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cab_driver_app",
+            "certificate_hash": "838ad2ca8480652c1e805e218bb8516ec59e487c"
+          }
+        },
+        {
+          "client_id": "459988856665-0vj2d1ins70mp34lsv2ljll64e9lflau.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA6rDHwAzH4Xb7t3SK5oXEWSd6Mra6lYc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "459988856665-0vj2d1ins70mp34lsv2ljll64e9lflau.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "459988856665-b8g9jam81u15khqdtqqd3ed3gn2ajusq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cabDriverApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

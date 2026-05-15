@@ -1,0 +1,36 @@
+{
+  "hosting": {
+    "public": "build/web",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      { "source": "/api/serp", "function": "apiProxy" },
+      { "source": "/api/barcode", "function": "apiProxy" },
+      { "source": "/api/upc", "function": "apiProxy" },
+      { "source": "**", "destination": "/index.html" }
+    ],
+    "predeploy": ["flutter build web --release"]
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "test-fb69b",
+          "appId": "1:459988856665:android:18c68a0d787486b883a648",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "test-fb69b",
+          "configurations": {
+            "android": "1:459988856665:android:18c68a0d787486b883a648",
+            "web": "1:459988856665:web:994acf6896ba875683a648"
+          }
+        }
+      }
+    }
+  }
+}
